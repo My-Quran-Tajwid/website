@@ -1,4 +1,4 @@
-<img width="1643" height="518" alt="Frame 1" src="https://github.com/user-attachments/assets/b177b0d8-168a-4dec-9994-ec6eb66d4502" />
+<img width="1643" height="518" alt="Repository banner" src="https://github.com/user-attachments/assets/b177b0d8-168a-4dec-9994-ec6eb66d4502" />
 
 # My Quran Tajwid Website
 
@@ -26,6 +26,8 @@ Contributions are welcome! Please feel free to submit a Pull Request. For major 
 ## License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
+
+The fonts is licensed by its owner.
 
 ## Acknowledgments
 
